@@ -1,0 +1,110 @@
+
+
+// Candidate Details APIs
+const candidateDetailsAPIs = [
+  { method: "GET",    url: "/candidate_details/showallcandidate" },
+  { method: "GET",    url: "/candidate_details/allcandidate" },
+  { method: "GET",    url: "/candidate_details/showcandidatebyid/:candidateId" },
+  { method: "POST",   url: "/candidate_details/createcandidate" },
+  { method: "PUT",    url: "/candidate_details/updatecandidate" },
+  { method: "DELETE", url: "/candidate_details/deletecandidate_details/:candidateid" },
+  { method: "POST",   url: "/candidate_details/upload-profile" },
+  { method: "GET",    url: "/candidate_details/get-profile-picture/:userId" },
+  { method: "GET",    url: "/candidate_details/byuserid/:userid" },
+  { method: "POST",   url: "/candidate_details/upload-cv" },
+  { method: "GET",    url: "/candidate_details/download-cv/:filename" }
+];
+
+// Category APIs
+const categoryAPIs = [
+  { method: "GET",    url: "/category/getcategory" },
+  { method: "GET",    url: "/category/getcategorytop" },
+  { method: "GET",    url: "/category/getcategorybyid/:categoryid" },
+  { method: "PUT",    url: "/category/addcategory" },
+  { method: "PUT",    url: "/category/edit/:id" },
+  { method: "DELETE", url: "/category/delete/:id" },
+  { method: "GET",    url: "/category/get-categories-by-industry/:industry" }
+];
+
+// Cities APIs
+const citiesAPIs = [
+  { method: "GET",    url: "/cities/showallcities" },
+  { method: "GET",    url: "/cities/showcitybyid/:id" },
+  { method: "POST",   url: "/cities/createcity" },
+  { method: "PUT",    url: "/cities/deletecity/:city_id" },
+  { method: "PUT",    url: "/cities/updatecity" }
+];
+
+// Companies APIs
+const companyDetailsAPIs = [
+  { method: "POST",   url: "/companyDetails/createcompany" },
+  { method: "GET",    url: "/companyDetails/companylist" },
+  { method: "GET",    url: "/companyDetails/topcompany" },
+  { method: "GET",    url: "/companyDetails/bycompanyid/:id" },
+  { method: "PUT",    url: "/companyDetails/removecompany/:id" },
+  { method: "PUT",    url: "/companyDetails/updatecompany" }
+];
+
+// Complaints APIs
+const complaintsAPIs = [
+  { method: "POST",   url: "/complaints/createcomplaint" },
+  { method: "GET",    url: "/complaints/getcomplaints" },
+  { method: "GET",    url: "/complaints/getcomplaint/:id" },
+  { method: "PUT",    url: "/complaints/updatecomplaint/:id" },
+  { method: "PUT",    url: "/complaints/deletecomplaint/:id" }
+];
+
+// Contact APIs
+const contactAPIs = [
+  { method: "POST",   url: "/contact/createcontact" },
+  { method: "GET",    url: "/contact/getcontacts" },
+  { method: "GET",    url: "/contact/getcontact/:id" },
+  { method: "PUT",    url: "/contact/updatecontact/:id" },
+  { method: "DELETE", url: "/contact/deletecontact/:id" },
+  { method: "PUT",    url: "/contact/toggleisactive/:contactid" }
+];
+
+// Department APIs
+const departmentAPIs = [
+  { method: "POST",   url: "/department/adddepartment" },
+  { method: "GET",    url: "/department/get-all-departments" },
+  { method: "GET",    url: "/department/getdepartment/:id" },
+  { method: "PUT",    url: "/department/updatedepartment/:id" },
+  { method: "DELETE", url: "/department/delete/:id" }
+];
+
+// Feedback APIs
+const feedbackAPIs = [
+  { method: "POST",   url: "/feedback/createFeedback" },
+  { method: "GET",    url: "/feedback/getFeedbacks" }
+];
+
+// Notice APIs
+const noticeAPIs = [
+  { method: "GET",    url: "/notice/allnotice" },
+  { method: "GET",    url: "/notice/noticebyid/:id" },
+  { method: "GET",    url: "/notice/noticebyaudience/:userid" },
+  { method: "POST",   url: "/notice/createnotice" },
+  { method: "PUT",    url: "/notice/updatenotice/:id" },
+  { method: "PUT",    url: "/notice/deletenotice/:notice_id" }
+];
+
+// Users APIs
+const usersAPIs = [
+  { method: "GET",    url: "/users/allusers" },
+  { method: "GET",    url: "/users/details/id" },
+  { method: "GET",    url: "/users/searchuser/:userId" },
+  { method: "POST",   url: "/users/forget-password" },
+  { method: "POST",   url: "/users/searchuser/:userId" },
+  { method: "POST",   url: "/users/add-employer" },
+  { method: "DELETE", url: "/users/deleteUser" },
+  { method: "GET",    url: "/users/searchuserbyuseridmobile" },
+  { method: "PUT",    url: "/users/updateusers" },
+  { method: "PUT",    url: "/users/updateuserphone" },
+  { method: "PUT",    url: "/users/updateuseremail" },
+  { method: "PUT",    url: "/users/updateuserpassword" },
+  { method: "PUT",    url: "/users/activateuser/:id" },
+  { method: "POST",   url: "/users/adduser" },
+  { method: "PUT",    url: "/users/deactivateuser/:userid" },
+  { method: "DELETE", url: "/users/removeuser/:userid" },
+  { method: "GET",    url: "/users/finduser?id=id001" }
